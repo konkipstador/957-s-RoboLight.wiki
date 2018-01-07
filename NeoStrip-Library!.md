@@ -26,3 +26,7 @@ Follow the instructions in the Arduino code to update it to your team's IP addre
 You will need an Arduino, and Arduino Ethernet shield, and a case (optional) to set up the system, plus wires/soldering of your choice. Use Adafruit's tutorial to set up the wiring. https://learn.adafruit.com/adafruit-neopixel-uberguide/basic-connections
 
 Follow the tutorial and install the Arduino libraries as it suggests to. If the Ethernet libraries are not installed on the Arduino for whatever reason, find them and install them.
+
+A video of a demo yellow Theatre Chase:
+https://youtu.be/ix_5R-QS_1k
+
