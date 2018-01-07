@@ -29,4 +29,5 @@ Follow the tutorial and install the Arduino libraries as it suggests to. If the 
 
 A video of a demo yellow Theatre Chase:
 https://youtu.be/ix_5R-QS_1k
+Please excuse the duct tape holding the lights on, this was an offseason robot. :)
 
